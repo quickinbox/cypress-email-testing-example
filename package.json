@@ -1,0 +1,13 @@
+{
+  "name": "cypress-email-testing-example",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Test email verification links and OTP codes in Cypress with real disposable inboxes.",
+  "scripts": {
+    "test": "cypress run"
+  },
+  "devDependencies": {
+    "cypress": "^13.15.0"
+  },
+  "license": "MIT"
+}
