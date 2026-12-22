@@ -11,7 +11,7 @@ Three small custom commands (`cy.createInbox()`, `cy.waitForEmail()`, `.emailLin
 ## Quick start
 
 ```bash
-git clone https://github.com/ahmed0105275975-hue/cypress-email-testing-example
+git clone https://github.com/quickinbox/cypress-email-testing-example
 cd cypress-email-testing-example
 npm install
 
@@ -57,8 +57,8 @@ For teams and CI, the [QuickInbox Business API](https://quickinbox.net/) gives y
 ## Learn more
 
 - Step-by-step guide: [Email testing in Cypress: verification links and OTP codes](https://quickinbox.net/blog/cypress-email-testing)
-- Same thing for Playwright: [playwright-email-testing-example](https://github.com/ahmed0105275975-hue/playwright-email-testing-example)
-- Node, Python and curl: [email-otp-testing-examples](https://github.com/ahmed0105275975-hue/email-otp-testing-examples)
+- Same thing for Playwright: [playwright-email-testing-example](https://github.com/quickinbox/playwright-email-testing-example)
+- Node, Python and curl: [email-otp-testing-examples](https://github.com/quickinbox/email-otp-testing-examples)
 
 ## License
 
