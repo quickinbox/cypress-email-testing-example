@@ -1,6 +1,6 @@
 # Cypress email testing example
 
-Test **email verification links** and **one-time codes (OTP)** in [Cypress](https://www.cypress.io) with real, disposable inboxes, without mocking your mailer.
+Test **email verification links** and **one-time codes (OTP)** in [Cypress](https://www.cypress.io) with real test inboxes, without mocking your mailer.
 
 Three small custom commands (`cy.createInbox()`, `cy.waitForEmail()`, `.emailLink()`) use the free [QuickInbox](https://quickinbox.net) API through `cy.request`, so your test can create an address, wait for the real email and use the link or code inside it.
 
